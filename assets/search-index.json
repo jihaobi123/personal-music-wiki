@@ -1,0 +1,651 @@
+[
+  {
+    "title": "DJ接歌模式",
+    "url": "concepts/DJ接歌模式.html",
+    "kind": "concept",
+    "tags": [
+      "dj",
+      "mixing",
+      "dance-music-structure"
+    ],
+    "text": "DJ 接歌模式是基于舞曲结构、能量段落、频率关系和 phrase 对齐来设计两首曲目之间过渡的方法。核心不是“随便把两首歌叠起来”，而是判断 A 曲当前段落和 B 曲进入段落的功能是否互补。 基础结构 常见舞曲结构包括： Intro Break Break Down Build up Drop Middle Break Outro 接歌前需要先识别两首歌的出歌点、接歌点、高潮段、收尾段和可叠加段。 常见模式 头接尾 结构：B 曲 intro + break 接 A 曲 Drop 或高潮段。 适合手法： 全频混音 低切 8x8 拍或 phrase 对齐 用途：在 A 曲高能段仍然保持舞池能量时，让 B 曲从较平缓的开头进入。 人声或旋律叠加结尾鼓点 结构：B 曲 Break down + Vocals or Melodic 接 A 曲 Outro。 适合手法： B 曲人声减低频 保留中高音 A 曲 Outro 鼓点保留节奏地基 用途：用 B 曲旋律或人声承接 A 曲结尾的鼓点，完成情绪衔接。 前奏鼓点叠加人声或旋律 结构：B 曲 Break down / intro break 接 A 曲 Vocals or Melodic。 适合手法： 前奏鼓点可直接叠加 不一定需要削减全频音量 重点判断鼓点是否干净、低频是否冲突 用途：在 A 曲人声或旋律主体下，用 B 曲节奏建立下一首歌的推进感。 操作判断 先看结构，再看波形。 先判断能量关系，再选择 EQ。 人声和旋律负责情绪，鼓点和低频负责地基。 接歌点要服务于舞池连续性，而不只是技术动作。 8x8 拍与 phrase 对齐能降低突兀感。 Related DJ音乐品味与职业能力 DJ具备的能力和操作：图片资料整理"
+  },
+  {
+    "title": "DJ音乐品味与职业能力",
+    "url": "concepts/DJ音乐品味与职业能力.html",
+    "kind": "concept",
+    "tags": [
+      "dj",
+      "music-taste",
+      "digging",
+      "career",
+      "aesthetics"
+    ],
+    "text": "DJ 的职业能力不能只理解为设备操作、混音和控场。技术能力是基础层，音乐品味、结构审美、曲库深度和现场判断共同决定 DJ 的上限和职业生命周期。 技术决定下限，品味决定上限 数字 DJ 时代降低了设备门槛。自动对拍、波形同步、智能 Key 分析、Stems 分轨和 AI 推荐曲库，让“会混音”越来越商品化。因此，成熟 DJ 的差异不再主要来自炫技，而来自音乐选择、声音判断和现场叙事。 音乐品味不是风格偏好 音乐品味不是简单地喜欢 Techno、House、Trance 或 Hip Hop，而是一套长期形成的声音判断系统，包括： 对节奏结构的敏感度。 对频率层次的辨识能力。 对情绪推进的感知能力。 对声音空间感的理解。 对重复与变化关系的控制能力。 对 groove 动态密度和能量释放节奏的判断。 这种品味本质上是一种结构审美。 Digging 是曲库和身份的基础 Digging 指 DJ 收盘、找盘、挖掘音乐的过程。它不是简单收藏，而是建立声音差异化的方式。只依赖榜单、流行歌、平台推荐、Remix/Edit，会让 DJ 的曲库趋同；主动搜索、长期聆听和历史挖掘，才能形成辨识度。 在 Hip hop 语境里，Digging 还是一种文化劳动。它要求 DJ 越过平台榜单和表层流行，回到黑胶、地下 mixtape、早期黑人音乐、爵士、放克、灵魂乐等谱系里寻找材料。真正的差异化不是“找到更多歌”，而是找到别人没注意到的音乐，并让它在现场成立。 现场能力 职业 DJ 需要： 读懂舞池。 调动情绪。 在个人审美和现场需求之间找到平衡。 用音乐选择建立现场秩序。 根据场景决定能量推进、释放和回收。 Hip hop DJ 的现场能力还包括与 MC 的默契、为 freestyle 或 battle 留出 drop / break / 留白、用经典 hook 拉回注意力，以及通过反差曲目、采样彩蛋或台词片段制造惊喜。 从“什么火放什么”到“放什么火什么” 商业场景要求 DJ 知道当下流行什么，也要读懂舞池，而不是只表达个人审美。但如果 DJ 只播放热门歌，就会变成可替换的播放器。 更高阶的 DJ 能把被埋没的音乐带进现场，并通过时机、顺序和混搭让它成立。这里的能力不是反流行，而是在理解流行和现场的基础上，建立自己的声音判断。 职业生态位 音乐品味会影响 DJ 的长期职业位置： 商业娱乐场景中的功能型 DJ。 Underground 场景中的文化型 DJ。 音乐策划、厂牌、空间音乐设计或声音艺术方向。 一个 DJ 吸引什么听众、进入什么场景、与哪些同行建立连接，以及行业如何定义其身份，都与其音乐品味有关。 算法时代的风险 音乐平台的推荐算法会强化既有偏好，让听歌路径趋同。长期依赖平台推荐会削弱主动挖掘能力，使 DJ “听得很多”，但声音辨识力下降。高水平 DJ 需要主动搜索能力，以及长期聆听、观察、现场经验和对声音结构的理解。 Related DJ接歌模式 HipHopDJ文化理解 DJ具备的能力和操作：图片资料整理 Hip hop DJ文化理解：图片资料整理"
+  },
+  {
+    "title": "HipHopDJ文化理解",
+    "url": "concepts/HipHopDJ文化理解.html",
+    "kind": "concept",
+    "tags": [
+      "dj",
+      "hip-hop",
+      "music-culture",
+      "digging",
+      "live-control",
+      "product-research"
+    ],
+    "text": "Hip hop DJ 不是单纯的音乐播放者，而是文化传承者、节奏掌控者、现场氛围创造者和音乐叙事者。其价值不只来自设备操作，而来自对音乐历史、曲库谱系、现场情绪和文化根源的综合判断。 核心定义 真正的 Hip hop DJ 是“用音乐讲故事的人”。转盘、混音台和控制器只是工具，DJ 的核心工作是把音乐从背景播放变成一条现场叙事线：什么时候铺垫、什么时候 drop、什么时候 break、什么时候留白、什么时候用一首意料之外的歌改变房间的情绪。 文化底蕴 优秀 Hip hop DJ 需要理解： Old School 到 New School 的演变。 Hip hop 四大元素：DJ、MC、街舞、涂鸦。 经典曲目、地下 mixtape 和本地场景脉络。 爵士、放克、灵魂乐等 Hip hop 采样和 groove 的根源。 这使 DJ 的选曲不只是“好听”，而是有谱系、有出处、有态度。 Digging 是身份基础 Digging 指收盘、找盘、挖掘黑胶唱片或音乐的过程。它不是收藏癖，也不是平台搜索，而是一种文化劳动。 网络时代看似不缺音乐，但平台榜单、热门歌、新专辑、remix/edit 只是表层。真正的 digging 是越过平台推送，回到历史脉络、地下发行、被埋没的黑人音乐和边缘声音中，建立别人难以复制的曲库。 DJ 的差异化来自：找到别人没注意到的音乐，并让它在现场成立。 技术服务叙事 Hip hop DJ 的技术包括： Scratch：节奏切割和音效创造。 Beat Juggling：用多台唱机重组鼓点，创造新节奏。 Blending：在不同 BPM 或调性之间流畅过渡，维持能量不中断。 Drop / Break / 留白：为 MC、freestyle 或舞池反应留出空间。 设备掌控：熟悉黑胶、混音台和数字设备，并能处理突发故障。 这些技术不是为了炫技，而是为了让现场叙事更准确。 现场掌控 DJ 要读懂人群反应，根据情绪实时调整曲目。高潮时可以切到集体记忆强的歌，冷场时可以用经典 hook 拉回注意力，也可以通过反差曲目、采样彩蛋、电影台词或新闻片段制造惊喜。 与 MC 的默契也属于现场掌控：DJ 需要提供精准 beat drop、break 和间奏留白，让说唱、freestyle、battle 或舞池互动能够发生。 “什么火放什么” 与 “放什么火什么” 商业场景要求 DJ 理解流行趋势、读懂舞池、满足现场需求。但如果 DJ 只播放热门歌，就会变成可替换的播放器。 更高阶的 DJ 能把听众没听过、被埋没或不在平台表层的音乐带进现场，并通过时机、顺序和混搭让它成立。这就是从“什么火放什么”走向“放什么火什么”。 个人风格与职业精神 个人风格可以体现在： 声音标签：采样习惯、鼓点手感、氛围质地。 视觉符号：手势、设备改装、舞台表现。 原创内容：mixtape、remix、beat tape。 职业精神包括： 维护设备、校准唱针、保养黑胶，保护音质。 即使商业化成功，也继续支持地下、本土 battle 和社区场景。 尊重 Hip hop 的文化根源，而不是只消费其表面符号。 对无 DJ 场景产品的启发 对 小型无DJ场景音乐氛围控制硬件 来说，这个概念很关键：产品不能把 DJ 简化为“控制播放的人”。DJ 的不可替代价值包括文化判断、曲库深度、现场读取、drop / break 时机和音乐叙事。 因此，产品更准确的定位不是“替代 DJ”，而是帮助没有 DJ 的小场景减少手机控歌的打断，让组织者更容易维持音乐流动和现场能量。它服务的是 DJ 工作中的局部控场摩擦，而不是完整 DJ 能力。 Related DJ音乐品味与职业能力 DJ接歌模式 Hip hop DJ文化理解：图片资料整理 小型无DJ场景音乐氛围控制硬件"
+  },
+  {
+    "title": "Reddit社区研究策略",
+    "url": "concepts/Reddit社区研究策略.html",
+    "kind": "concept",
+    "tags": [
+      "reddit",
+      "user-research",
+      "community",
+      "go-to-market"
+    ],
+    "text": "Reddit 社区研究用于观察海外用户语言、场景痛点、文化观点和产品讨论。它不应被当成直接投放问卷或产品需求访谈的地方。 原则 先读社区规则、置顶帖、weekly threads。 不直接发 market research、focus group、survey、beta testing 或 self promotion。 严格社区中优先发文化现象讨论帖，而不是产品反馈帖。 不面向酒精、成人娱乐、违禁物质等主题社区做早期调研或引流。 先观察语言，再参与评论，再发讨论帖，最后私信深聊。 不推荐的问法 不要直接问： 不要直接问： 推荐的问法 更适合问文化和场景现象： Key Communities Dance / street dance: r/Dance, r/bboy, r/hiphop101。 DJ / gear: r/DJs, r/Beatmatch, r/DJgear, r/DJSetups, r/mobileDJ。 Events: r/EventPlanning, r/eventprofs, r/experientialmarketing。 Rave / electronic music: r/aves, r/EDM, r/electronicmusic。 Fitness: r/GroupFitness, r/personaltraining, r/Fitness。 Social dance: r/Salsa, r/Bachata, r/SwingDancing。 Research Output 每次 Reddit 研究应沉淀： 用户原话。 场景名称。 控场者是谁。 音乐角色是什么。 手机/歌单/音响哪里不够。 是否支持 小型无DJ场景音乐氛围控制硬件 的产品假设。 Related 场景优先级地图 硬件必要性来源 小型无DJ场景音乐氛围控制硬件"
+  },
+  {
+    "title": "产品知识库定位",
+    "url": "concepts/产品知识库定位.html",
+    "kind": "concept",
+    "tags": [
+      "product",
+      "wiki",
+      "strategy",
+      "research"
+    ],
+    "text": "这个 Wiki 的主线是产品相关知识库，而不是单纯的 DJ 学习笔记。DJ、音乐、舞池、街舞、内容、社群、线下空间等材料，都是为了服务产品理解、用户洞察、场景研究和产品判断。 核心定位 该知识库用于沉淀： 产品想法与产品策略。 目标用户、使用场景和真实需求。 行业、文化、内容和社区研究。 竞品、替代方案和市场结构。 功能设计、信息架构、运营机制和商业判断。 个人对产品、审美、用户体验和长期机会的思考。 DJ 内容的角色 当前已有的 DJ 资料应被理解为产品研究材料： DJ接歌模式 可用于理解 DJ 的操作任务、工作流、专业技能和工具需求。 DJ音乐品味与职业能力 可用于理解 DJ 的职业成长、内容差异化、曲库建设、审美系统和身份定位。 这些内容不是为了把 Wiki 变成 DJ 教材，而是为了帮助产品判断： DJ 用户真正需要什么能力支持。 现有工具、内容或服务在哪些环节帮不上忙。 音乐品味、Digging、曲库管理、现场判断是否可以被产品化支持。 产品如何服务职业成长，而不只是解决单点操作问题。 当前产品研究主线 当前新增的 party / dance / event 场景资料，把产品主线进一步具体化为 小型无DJ场景音乐氛围控制硬件。这条主线关注的不是“替代 DJ”，而是小型现场中真实存在的音乐、灯光、控制、麦克风与氛围硬件入口。 因此，之后合并资料时应优先归类到： 场景优先级地图 — 这个资料对应哪个用户场景，是否适合第一阶段验证。 硬件必要性来源 — 为什么这里需要硬件，而不是只靠 App 或歌单。 Reddit社区研究策略 — 这个资料是否提供社区语言、调研问题或海外用户入口。 小型无DJ场景音乐氛围控制硬件 — 这个资料是否改变产品定义、V0.1 模块或价值主张。 未来整理原则 新增资料时，优先追问它对产品有什么启发： 它揭示了什么用户需求？ 它指向什么使用场景？ 它暴露了什么痛点、门槛或机会？ 它能转化为什么功能、内容、服务、社区机制或商业模式？ 它如何改变当前产品假设？ Related 小型无DJ场景音乐氛围控制硬件 场景优先级地图 硬件必要性来源 DJ接歌模式 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "场景优先级地图",
+    "url": "concepts/场景优先级地图.html",
+    "kind": "concept",
+    "tags": [
+      "scene-selection",
+      "product-strategy",
+      "validation"
+    ],
+    "text": "场景优先级地图用于判断哪些 party / dance / event 场景适合当前产品第一阶段验证。判断标准不是“是否需要 DJ”，而是是否满足：音乐重要、没有专业 DJ、手机/歌单不够、需要低门槛实体控制点。 P0：第一批验证场景 街舞练舞局 / Open Session 音乐不是背景，而是舞者进入状态和保持律动的基础。痛点包括手机控歌打断参与、蓝牙/通知/电量不稳定、谁来管歌不清晰、低频和声压不足。 小型 Cypher 音乐直接影响舞者表达和现场能量。适合验证“普通歌单不够控场”，关键需求包括 keep groove、快速切能量、MC ducking、低延迟和明确音乐锚点。 高校街舞社 / 舞房活动 适合作为种子用户来源。社团负责人、舞房老师或练舞组织者经常承担控场责任，同时对低门槛和可传播设备更敏感。 P1：第二阶段泛化 小型 House Party：需求分散，但 host 控制、灯光氛围、多人数歌混乱等问题明显。 Fitness / Workout Class：需要把产品语言从 vibe 转为 class stage，强调教练麦克风和课程段落控制。 Coffee Rave / Daytime Dance Event：适合观察生活方式化、轻量舞动、可拍照空间和小型活动声光体验。 Brand Pop up / 潮流活动：适合 ToB 活动方案，强调可定制外观、灯光和空间装置感。 P2 / P3：谨慎或延后 Social Dance Party：有机会，但需尊重舞种音乐结构。 Outdoor / Tailgate / Camping Party：硬件存在价值明确，但更接近 party speaker 市场。 Wedding / Club / Rave / 大型 Battle：专业系统成熟或容错要求高，不适合第一阶段。 Karaoke / Watch Party：音乐控制逻辑偏离主线。 Use In Product Work 每次新增场景资料时，应标注： 音乐角色：背景、社交增强、节奏驱动、活动主结构。 控场者：谁真正负责音乐、流程、麦克风或现场气氛。 硬件必要性：声音、控制、灯光、麦克风、空间锚点、可靠性、付费理由。 产品机会：是否适合 V0.1 验证，还是只适合作为灵感或后续泛化。 Related 小型无DJ场景音乐氛围控制硬件 硬件必要性来源 产品知识库定位"
+  },
+  {
+    "title": "小型无DJ场景音乐氛围控制硬件",
+    "url": "concepts/小型无DJ场景音乐氛围控制硬件.html",
+    "kind": "concept",
+    "tags": [
+      "product-definition",
+      "hardware",
+      "music-control",
+      "vibe"
+    ],
+    "text": "这是当前产品 Wiki 中更准确的产品定义：一个面向练舞局、cypher、小型 party 和轻量活动的 vibe first 音乐控场设备。它把音响、简单音乐控制、麦克风协同、灯光反馈和场景模式整合成一个低门槛现场硬件入口。 为什么不是“AI DJ 音响” “AI DJ 音响”容易把产品误导成自动 DJ 或专业 DJ 替代品。当前更有力的切口不是替代 DJ，而是在没有专业 DJ 的小型现场中提供： 更稳定的音乐播放。 更低打扰的实体控制。 更明确的空间音乐锚点。 更好的声音覆盖和低频。 基础灯光氛围。 麦克风/主持/教练讲话协同。 一句话定义 面向小型无 DJ 场景的音乐与氛围控制硬件入口。 适用场景 优先场景： 街舞练舞局 / Open Session。 小型 Cypher。 高校街舞社 / 舞房活动。 小型 House Party。 Fitness / Workout Class。 Coffee Rave / Daytime Dance Event。 Brand Pop up / 潮流活动。 暂不优先： Club / Nightclub。 Rave / EDM Festival。 Wedding Reception。 大型正式 Battle。 KTV / Karaoke。 Watch Party / Game Night。 V0.1 模块 P0: 音响输出。 实体音量旋钮。 简单控乐按钮。 App 曲库 / 设置入口。 平滑切歌。 P1: 麦克风 ducking。 基础灯光反馈。 外接音频输出。 电池供电，取决于便携版本优先级。 P3: 高级自动 DJ。 Stems 实时控制。 Product Questions 谁是现场真正的控场者：host、MC、老师、社团负责人、空间主理人，还是“离音响最近的人”？ 用户最痛的是曲库不够、切歌太麻烦、声音不够、气氛不够，还是没有人愿意管音乐？ 硬件的价值是声音、控制、灯光、麦克风、稳定性，还是它作为“局”的视觉锚点？ Related 硬件必要性来源 场景优先级地图 Reddit社区研究策略 DJ接歌模式"
+  },
+  {
+    "title": "硬件必要性来源",
+    "url": "concepts/硬件必要性来源.html",
+    "kind": "concept",
+    "tags": [
+      "hardware",
+      "product-research",
+      "value-proposition"
+    ],
+    "text": "硬件必要性来源用于回答：为什么这个产品不能只是手机 App 或歌单，而需要一个真实存在的音乐、灯光、控制、麦克风与氛围硬件入口。 七个来源 声学必要性 手机或小音箱无法覆盖多人空间，低频不足，声音不稳定。产品需要具备足够声压、低频和外接音响能力。 控制必要性 手机控歌需要低头、切 App、找歌，破坏现场参与感。现场需要实体按钮、旋钮或低打扰控制界面。 灯光必要性 Party / 活动需要把普通房间变成“一个局”。基础节奏灯、氛围灯、状态灯可以让空间更快进入状态。 麦克风必要性 MC、教练、主持人需要讲话，音乐需要自动 ducking。麦克风输入和自动降音乐是强功能点。 空间锚点必要性 设备本身让现场知道“音乐被管理着”。硬件可成为无 DJ 场景中的公共控制点和视觉中心。 可靠性必要性 手机蓝牙、网络、通知、电量都可能不稳定。现场需要稳定播放、离线准备、外接输出和电源管理。 商业付费必要性 用户更愿意为实体设备付费，硬件也更适合拍照传播。外观、质感、可见性是产品价值的一部分。 Product Implication 如果一个场景只需要背景音乐，纯 App 或普通音响可能足够。只有当多个硬件必要性同时成立时，才适合作为本产品的优先切入场景。 Related 小型无DJ场景音乐氛围控制硬件 场景优先级地图"
+  },
+  {
+    "title": "音乐网站资源库",
+    "url": "concepts/音乐网站资源库.html",
+    "kind": "concept",
+    "tags": [
+      "music-discovery",
+      "music-production",
+      "dj",
+      "websites",
+      "digging",
+      "product-research"
+    ],
+    "text": "音乐网站资源库是当前 Wiki 中用于“找音乐、找 DJ 舞曲、找原创音乐人、找声音制作参考、学音乐制作、找素材、查工具、看设备”的站点索引。它的核心价值不是收藏链接本身，而是把不同网站放进可调用的使用语境里：需要什么音乐问题时，优先查哪个入口。 调用规则 需求 优先调用 说明 查 DJ 舞曲、串烧、Remix、Bootleg、Mashup、BPM、Key DJOffice音乐网, DJ92新轮回DJ舞曲网, PromoDJ 面向 DJ 曲库和现场选曲 discovery 查 DJ / producer 社区作品、mix、track PromoDJ 偏国外 DJ / producer 社区 查原创音乐、独立音乐人、华语新声音 StreetVoice街声 偏音乐人生态、作品发布和社区观察 查声音设计、配乐、音效库、field recording、沉浸式声音 SkySound 偏专业声音制作服务，不是舞曲曲库 学乐理、调性、和弦、音阶、音乐制作基础 MusicTheorySite, AbletonLearningMusic 一个偏乐理概念和工具，一个偏浏览器交互式音乐制作学习 找采样、loop、MIDI、preset、sound pack Splice 面向制作人的素材库和音色搜索入口 找视频/广告/游戏配乐、版权音乐、音效素材 AudioJungle, SoundsCrate 一个偏 marketplace，一个偏免费/免版税素材库；都要核对具体授权 提取人声/伴奏、测调、测 BPM、做翻唱准备 VocalRemover 在线 AI 音频处理工具，适合快速草稿和练习 查中文录音、混音、VST、设备、接单、招聘、二手信息 音频应用Audiobar 中文音频制作社区和论坛 查乐器、录音设备、DJ 设备、插件、用户评价和购买参考 Sweetwater 音乐设备和 pro audio 零售/评测入口 查中文编曲、合成器、混音、采样、母带、音色设计知识 DTMWiki 中文 DTM / 编曲百科和社区 查 BPM / Key / Camelot / harmonic mixing Tunebat, SongBPM Tunebat 更完整，SongBPM 更轻量 探索音乐风格地图、微流派、艺术家邻近关系 EveryNoiseAtOnce 数据已停止更新，但仍是强风格地图 查电子舞曲、DJ 榜单、label、club/festival 曲目 Beatport 电子音乐 DJ digging 和市场观察入口 查授权 cover、重录版本、商业音乐 licensing TencyMusic 内容创作者/商业场景音乐授权参考 查商业授权音乐、创作者配乐、品牌/广告/电影用音乐 EpidemicSound, PremiumBeat, Musicbed 三者都适合付费授权，但 licensing 语言和适用项目不同 查专辑封面、Apple 媒体元数据 OppsuISearch 适合音乐收藏整理、博客配图和封面检索 查 YouTube 视频可用免费音乐/音效 YouTubeAudioLibrary, AudioLibraryNoCopyrightMusic 官方库与第三方 no copyright 音乐入口要分开核验 待核验在线工具聚合 Toolstud 图片称其包含节奏分析和音频处理，但站点身份需复核 产品研究价值 为 DJ音乐品味与职业能力 的 Digging 主题提供具体站点入口。 为 小型无DJ场景音乐氛围控制硬件 的曲库入口、推荐策略和场景验证提供素材来源。 为街舞练舞局、cypher、house party、coffee rave、brand pop up 等场景提供不同层级的音乐来源：DJ 舞曲、原创音乐、声音设计参考。 为音乐制作新人提供从“学习基础”到“找素材”再到“处理音频”和“购买设备”的路径。 为产品功能拆解提供参考：内容库、学习引导、工具能力、社区研究、设备生态。 为 DJ / 制作人的曲库准备增加 BPM、Key、流派地图、电子音乐商店、封面和授权音乐来源。 为视频、品牌、广告、影视和创作者项目提供更专业的商业音乐授权平台入口。 使用边界 这些网站在 Wiki 中默认作为 discovery 和研究入口。任何下载、商用、公开播放、采样、转存、AI 分离、二次发布或产品内调用，都需要回到对应网站确认授权、会员规则、版权声明和使用限制。 Related 音乐网站收录清单 音乐制作必备网站集合：图片资料整理 补充音乐网站：DTMWiki、BPM工具、DJ资源、封面与Audio Library 商业授权音乐平台：Epidemic Sound、PremiumBeat、Musicbed DJ音乐品味与职业能力 HipHopDJ文化理解 小型无DJ场景音乐氛围控制硬件"
+  },
+  {
+    "title": "AbletonLearningMusic",
+    "url": "entities/AbletonLearningMusic.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "ableton",
+      "learning",
+      "music-production",
+      "interactive"
+    ],
+    "text": "Ableton Learning Music is Ableton's interactive browser based music making course. It teaches core ideas such as beats, tempo, notes, scales, chords, basslines, melodies and song structure. URL https://learningmusic.ableton.com/ Use In This Wiki Learn music making fundamentals without installing a DAW. Use when a beginner needs to feel how drums, bass, chords and melodies combine. Pair with MusicTheorySite: theory concepts from MusicTheorySite can be made concrete through Ableton's interactive exercises. Caveats It teaches music making concepts, not the full Ableton Live production workflow. Best as a beginner/intermediate learning resource, not as a sample library or licensing platform. Related 音乐网站资源库 MusicTheorySite DJ音乐品味与职业能力"
+  },
+  {
+    "title": "AudioJungle",
+    "url": "entities/AudioJungle.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "royalty-free-music",
+      "sound-effects",
+      "marketplace",
+      "licensing"
+    ],
+    "text": "AudioJungle is an Envato audio marketplace for royalty free music tracks and audio files. It is useful for finding licensed music and sound assets for video, film, advertising, games and other media projects. URL https://audiojungle.net Use In This Wiki Search for purchasable music, sound effects, logos, stingers and background tracks. Use when a project needs clearer licensing than ordinary music discovery sites. Useful for comparing marketplace based licensing with free/royalty free libraries such as SoundsCrate. Caveats Always inspect the specific item license before using a track in a product, video, event, game or commercial project. It is a marketplace, so asset quality, terms and fit vary by seller/item. Related 音乐网站资源库 SoundsCrate Splice"
+  },
+  {
+    "title": "AudioLibraryNoCopyrightMusic",
+    "url": "entities/AudioLibraryNoCopyrightMusic.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "audio-library",
+      "no-copyright-music",
+      "creator-music",
+      "licensing"
+    ],
+    "text": "Audio Library No Copyright Music is a third party free music discovery site/channel ecosystem for creator background music. It should not be confused with the official YouTubeAudioLibrary inside YouTube Studio. URL https://www.audiolibrary.com.co/ Use In This Wiki Search creator friendly background music and free music options. Use as a discovery layer when YouTube Audio Library, SoundsCrate or AudioJungle do not fit the project. Useful for video, vlog, stream and social content music research. Caveats “No copyright” is a marketing phrase, not a legal guarantee. Check each track's license, attribution requirements and Content ID status before publishing. Prefer official source links and keep license evidence for each used track. Related 音乐网站资源库 YouTubeAudioLibrary SoundsCrate AudioJungle"
+  },
+  {
+    "title": "Beatport",
+    "url": "entities/Beatport.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "dj",
+      "electronic-music",
+      "edm",
+      "store",
+      "charts",
+      "streaming"
+    ],
+    "text": "Beatport is a major electronic music store and DJ focused platform. It is useful for discovering electronic dance music tracks, labels, charts, exclusive releases and DJ oriented streaming options. URL https://www.beatport.com/ About: https://about.beatport.com/ Use In This Wiki Search electronic music releases by genre, label, artist and chart. Track club/festival facing dance music trends and DJ ecosystem signals. Use for DJ音乐品味与职业能力 digging, especially in House, Techno, Drum & Bass, Trance and other electronic genres. Use BPM/key/genre metadata as support for DJ接歌模式. Caveats Beatport is strongest for electronic dance music, not every DJ format. Relying only on charts can make a set generic; use labels, artist networks and deep catalog digging. Purchases/streaming access are governed by Beatport's current store and subscription terms. Related 音乐网站资源库 EveryNoiseAtOnce DJ接歌模式 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "DJ92新轮回DJ舞曲网",
+    "url": "entities/DJ92新轮回DJ舞曲网.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "dj",
+      "chinese-dj",
+      "remix",
+      "download"
+    ],
+    "text": "DJ92 / 新轮回DJ舞曲网 is represented in this ingest by a specific mvpdj 音乐标签页. URL https://www.dj92.cc/djtags/info/35455.html Use In This Wiki Search around Chinese DJ dance tracks, mvpdj 音乐, remix / 串烧 related resources and tag based discovery. Use when researching中文 DJ 舞曲资源如何通过标签、歌曲、舞曲和下载页组织。 Pair with DJOffice音乐网 for Chinese DJ track discovery, and with PromoDJ for international DJ / producer community comparison. Caveats The collected URL is a specific tag page, not necessarily the full site homepage. Confirm licensing, download rules and membership requirements before reusing any track. Related 音乐网站资源库 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "DJOffice音乐网",
+    "url": "entities/DJOffice音乐网.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "dj",
+      "chinese-dj",
+      "bpm",
+      "key",
+      "remix",
+      "download"
+    ],
+    "text": "DJOffice 音乐网 is a Chinese DJ dance music site positioned around 全球 DJ 舞曲精选. Search snapshots show track cards with genre/category, BPM, musical key, coins, date, listen/download and favorite actions. URL http://djoffice.cn https://www.djoffice.cn Use In This Wiki Search for Chinese DJ, Vina House, Techno, Electro / House / Tech, Bootleg, Mashup and Edit resources. Use BPM and key metadata as clues when researching transition friendly music for DJ接歌模式. Use as a concrete reference for how DJ music libraries expose operational metadata that could matter to 小型无DJ场景音乐氛围控制硬件. Caveats Direct request to http://djoffice.cn returned 403 during ingest; prefer trying https://www.djoffice.cn when calling the site. Confirm track rights, download rules, membership rules and public performance permissions before use. Related 音乐网站资源库 DJ接歌模式 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "DJ Premier",
+    "url": "entities/DJPremier.html",
+    "kind": "entity",
+    "tags": [
+      "dj",
+      "hip-hop",
+      "golden-age",
+      "sampling"
+    ],
+    "text": "DJ Premier is referenced as a golden era Hip hop DJ / producer figure, especially as a recognizable example of jazz piano sampling and a distinct sonic signature. Relevance Represents how a DJ / producer can build an identifiable sound language. Connects to DJ音乐品味与职业能力 and HipHopDJ文化理解 through the idea of taste as long term identity. Related HipHopDJ文化理解 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "DJ Shadow",
+    "url": "entities/DJShadow.html",
+    "kind": "entity",
+    "tags": [
+      "dj",
+      "hip-hop",
+      "instrumental",
+      "storytelling"
+    ],
+    "text": "DJ Shadow is referenced as a modern / instrumental Hip hop innovator associated with instrumental narrative and sample based storytelling. Relevance Represents DJing as musical narration and composition, not only live playback. Connects to HipHopDJ文化理解 through the idea of DJ as storyteller. Related HipHopDJ文化理解"
+  },
+  {
+    "title": "DTMWiki",
+    "url": "entities/DTMWiki.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "chinese",
+      "dtm",
+      "arrangement",
+      "mixing",
+      "synthesis",
+      "wiki",
+      "forum"
+    ],
+    "text": "DTMWiki is a Chinese DTM / arrangement encyclopedia and community forum. It is positioned as a one stop Chinese language knowledge base for arrangement, synthesis, mixing, sampling, mastering, sound design and music production concepts. URL https://dtmwiki.cn/ Use In This Wiki Search Chinese explanations for arrangement, synthesis, mixing, mastering, sampling, sound design and genre concepts. Use when translating English production vocabulary into Chinese learning context. Helpful for DJ音乐品味与职业能力 because production knowledge can deepen listening judgment and sound language vocabulary. Caveats Treat forum answers as community knowledge that may need cross checking. It is a learning/community site, not a sample library or licensing platform. Related 音乐网站资源库 AbletonLearningMusic MusicTheorySite DJ音乐品味与职业能力"
+  },
+  {
+    "title": "EpidemicSound",
+    "url": "entities/EpidemicSound.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "licensing",
+      "royalty-free",
+      "sound-effects",
+      "subscription",
+      "creator-music"
+    ],
+    "text": "Epidemic Sound is a music and sound effects licensing platform for creators and brands. It emphasizes direct licensing, subscription access, cleared online use and a catalog of music plus SFX. URL https://www.epidemicsound.com/ Use In This Wiki Search for music and sound effects for YouTube, TikTok, Instagram, Twitch, podcasts, websites and brand content. Use when a creator needs a repeatable subscription workflow rather than one off marketplace purchases. Compare with PremiumBeat and Musicbed when choosing a paid commercial music source. Licensing Notes Listening may be free, but downloading and publishing with Epidemic Sound music generally requires an active subscription or single track license. Published content is usually cleared according to the plan and platform/channel rules; check current terms before client work, paid ads, TV, cinema, live events or non standard distribution. Keep license evidence for every project. Related 音乐网站资源库 PremiumBeat Musicbed YouTubeAudioLibrary"
+  },
+  {
+    "title": "EveryNoiseAtOnce",
+    "url": "entities/EveryNoiseAtOnce.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "genre-map",
+      "music-discovery",
+      "data",
+      "spotify"
+    ],
+    "text": "Every Noise at Once is a music genre map and discovery site created by Glenn McDonald. It maps thousands of Spotify derived genres and microgenres in a spatial interface for exploring style relationships. URL https://everynoise.com/ Public map: https://everynoise.com/engenremap.html Use In This Wiki Explore genres, microgenres, artist clusters and adjacent styles. Use for digging prompts when DJ音乐品味与职业能力 needs broader style vocabulary. Helpful for understanding how algorithmic genre maps differ from cultural scene categories. Caveats The site stopped receiving new Spotify data after 2023 11, so it is a strong historical/style map but not a latest trend tracker. Genre labels can be playful, algorithmic or fuzzy; use listening and scene context to validate. Related 音乐网站资源库 Beatport DJ音乐品味与职业能力"
+  },
+  {
+    "title": "Grandmaster Flash",
+    "url": "entities/GrandmasterFlash.html",
+    "kind": "entity",
+    "tags": [
+      "dj",
+      "hip-hop",
+      "old-school"
+    ],
+    "text": "Grandmaster Flash is referenced as an Old School Hip hop DJ landmark associated with turntablism and the invention / popularization of scratch related DJ technique. Relevance Represents the technical and cultural roots of Hip hop DJing. Connects to HipHopDJ文化理解 as an example of DJ as craftsperson, not DJ as playlist operator. Related HipHopDJ文化理解"
+  },
+  {
+    "title": "J Dilla",
+    "url": "entities/JDilla.html",
+    "kind": "entity",
+    "tags": [
+      "producer",
+      "dj",
+      "hip-hop",
+      "rhythm"
+    ],
+    "text": "J Dilla is referenced as a producer / DJ adjacent figure known for broken rhythm feel and a highly recognizable beat language. Relevance Represents the crossover between DJing, production, sampling, and personal rhythmic signature. Connects to HipHopDJ文化理解 through the idea that DJ identity can be shaped by timing, texture, and groove rather than only track selection. Related HipHopDJ文化理解"
+  },
+  {
+    "title": "Kaytranada",
+    "url": "entities/Kaytranada.html",
+    "kind": "entity",
+    "tags": [
+      "dj",
+      "producer",
+      "hip-hop",
+      "electronic"
+    ],
+    "text": "Kaytranada is referenced as a modern innovator who blends electronic music and Hip hop sensibilities. Relevance Represents a contemporary path where DJing, production, groove, and cross genre taste merge. Connects to HipHopDJ文化理解 as an example of modern sound identity. Related HipHopDJ文化理解"
+  },
+  {
+    "title": "Kool Herc",
+    "url": "entities/KoolHerc.html",
+    "kind": "entity",
+    "tags": [
+      "dj",
+      "hip-hop",
+      "old-school",
+      "breakbeat"
+    ],
+    "text": "Kool Herc is referenced as an Old School Hip hop DJ landmark associated with creating / popularizing breakbeat looping. Relevance Represents the party, breakbeat, and dance floor roots of Hip hop DJ culture. Connects to HipHopDJ文化理解 through the idea that DJing shapes how the room moves, not just what song plays. Related HipHopDJ文化理解"
+  },
+  {
+    "title": "MusicTheorySite",
+    "url": "entities/MusicTheorySite.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "music-theory",
+      "learning",
+      "chords",
+      "scales",
+      "keys"
+    ],
+    "text": "MusicTheorySite is a music theory learning and tool site from the image collection. During ingest, musictheorysite.com redirected to Cancio's Learn Music Theory page. URL https://www.musictheorysite.com Current redirect observed: https://cancio.app/learn Use In This Wiki Learn or review basic theory: chords, scales, intervals, keys and harmonic relationships. Use when a music production question requires theory grounding before choosing samples, chords or melodic material. Useful companion to AbletonLearningMusic, which teaches music making interactively in the browser. Caveats The original domain currently redirects, so call the observed redirect target if the old URL changes. Treat it as a learning/tool site, not a music素材库. Related 音乐网站资源库 AbletonLearningMusic DJ音乐品味与职业能力"
+  },
+  {
+    "title": "Musicbed",
+    "url": "entities/Musicbed.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "licensing",
+      "sync-licensing",
+      "filmmakers",
+      "cinematic",
+      "artist-driven"
+    ],
+    "text": "Musicbed is a premium music licensing platform for filmmakers, agencies, brands and video creators. It is known for artist driven and cinematic music, with licensing built around sync and master use for visual projects. URL https://www.musicbed.com/ Use In This Wiki Search high emotion, cinematic, indie artist or composer driven tracks for films, documentaries, wedding films, brand films and ads. Use when the project needs music that feels less like stock library music and more like a real released song. Compare with EpidemicSound for creator subscription workflows and PremiumBeat for curated royalty free production music. Licensing Notes Musicbed commonly frames usage through synchronization/master use licensing for video or film projects. Subscription, single song, client, advertising, broadcast, festival and enterprise use may require different terms. Save license documents and project/client metadata to avoid future Content ID or client delivery confusion. Related 音乐网站资源库 EpidemicSound PremiumBeat TencyMusic"
+  },
+  {
+    "title": "OppsuISearch",
+    "url": "entities/OppsuISearch.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "album-cover",
+      "metadata",
+      "apple-media",
+      "artwork"
+    ],
+    "text": "Oppsu iSearch is an Apple media search and high resolution cover download tool. It is useful for finding album artwork and media metadata. URL https://i.oppsu.cn/ Use In This Wiki Search album covers, track metadata and Apple media information. Use for blog illustrations, personal library organization and music collection metadata cleanup. Helpful companion to DJ/library workflows when cover art and metadata quality matter. Caveats Album art is usually copyrighted; downloading a cover for reference is different from using it commercially. Verify usage rights before using covers in public posts, products or promotional materials. Related 音乐网站资源库 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "PremiumBeat",
+    "url": "entities/PremiumBeat.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "licensing",
+      "royalty-free",
+      "shutterstock",
+      "video-music",
+      "sound-effects"
+    ],
+    "text": "PremiumBeat is a curated royalty free music service owned by Shutterstock. It provides tracks, loops, stems and sound effects for videos, films, TV, advertising and other creative projects. URL https://www.premiumbeat.com/ Use In This Wiki Search curated royalty free music for video, advertising, corporate content, YouTube/Vimeo projects, film and TV workflows. Use when a project needs a more polished and licensing focused source than general free music sites. Compare with AudioJungle for marketplace style buying, EpidemicSound for subscription creator workflows and Musicbed for filmmaker oriented artist music. Licensing Notes Royalty free means licensed under specific terms, not free or unrestricted. PremiumBeat licenses may involve different rights for web, broadcast, ads, theatrical, enterprise or PRO related reporting; check current terms and project scope. Save receipt/license documentation with the project. Related 音乐网站资源库 EpidemicSound Musicbed AudioJungle"
+  },
+  {
+    "title": "PromoDJ",
+    "url": "entities/PromoDJ.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "dj",
+      "producer",
+      "mix",
+      "discovery"
+    ],
+    "text": "PromoDJ is a DJ / producer oriented music community and discovery site. URL https://www.promodj.com Use In This Wiki Search for DJ mixes, tracks, producer uploads and international DJ community references. Use as a discovery source when researching DJ音乐品味与职业能力, digging behavior and DJ identity formation. Compare with Chinese DJ music sites such as DJOffice音乐网 and DJ92新轮回DJ舞曲网 when studying how different communities organize dance music. Caveats Treat as a discovery and reference platform first. Confirm licensing and usage rights before downloading, sampling, public performance or product integration. Related 音乐网站资源库 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "SkySound",
+    "url": "entities/SkySound.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "sound-design",
+      "scoring",
+      "sound-library",
+      "production"
+    ],
+    "text": "SkySound / Skywalker Sound is a professional sound and music production reference site. Its services include sound design and editorial, music and scoring, sound library, field recording, immersive sound and other post production audio services. URL https://www.skysound.com Use In This Wiki Use for professional sound design, film/TV scoring, sound library, field recording and immersive audio research. Treat as a reference for high end audio service categories, not as a DJ music download site. Connects to product thinking when exploring how sound systems, physical spaces and audio craft create perceived quality. Caveats Not a DJ 曲库, remix site or general music download platform. Any service, library or project material should be treated as copyrighted professional material unless explicitly licensed otherwise. Related 音乐网站资源库 小型无DJ场景音乐氛围控制硬件"
+  },
+  {
+    "title": "SongBPM",
+    "url": "entities/SongBPM.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "bpm",
+      "tempo",
+      "dj",
+      "analysis"
+    ],
+    "text": "SongBPM is a lightweight BPM lookup site. It is useful when the immediate task is simply to find the tempo of a known song. URL https://songbpm.com/ Use In This Wiki Quickly look up the BPM of a track by name. Use as a fast first pass before more detailed key/BPM tools such as Tunebat. Useful for DJ prep, playlist tempo grouping and rough beatmatching research. Caveats It is simpler than full audio analyzers and may not cover every track. Tempo values should be checked manually for songs with tempo drift, live recordings or halftime/doubletime ambiguity. Related 音乐网站资源库 Tunebat DJ接歌模式"
+  },
+  {
+    "title": "SoundsCrate",
+    "url": "entities/SoundsCrate.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "sound-effects",
+      "royalty-free-music",
+      "productioncrate",
+      "licensing"
+    ],
+    "text": "SoundsCrate is a ProductionCrate audio resource for free sound effects and royalty free music. It is useful for finding SFX and production music for videos, games, podcasts and other media projects. URL https://soundscrate.com/ Current related app/site: https://app.soundscrate.com/ ProductionCrate audio page observed: https://soundscrate.productioncrate.com/ Use In This Wiki Search for sound effects, music cues, cinematic hits, transitions, ambience and production music. Use when a project needs fast SFX or royalty free music options. Compare with AudioJungle: SoundsCrate is more library like, while AudioJungle is more marketplace like. Caveats The image says no attribution is needed, and the current site also presents no attribution language for some assets, but license terms should still be checked per asset and plan. Keep separate from DJ music discovery sites; this is more media production素材 than DJ 曲库. Related 音乐网站资源库 AudioJungle Splice"
+  },
+  {
+    "title": "Splice",
+    "url": "entities/Splice.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "samples",
+      "loops",
+      "midi",
+      "presets",
+      "sound-design"
+    ],
+    "text": "Splice is a royalty free sample library and music production resource platform for sounds, loops, FX, MIDI, presets and sound packs. URL https://splice.com/ Use In This Wiki Search for samples, loops, one shots, FX, MIDI, presets and genre specific sound packs. Use as a core material source when researching beat making, production workflows, sound design and style references. Relevant to DJ音乐品味与职业能力 because sample choice and source discovery influence musical identity. Caveats Royalty free does not mean without rules. Check Splice's current subscription terms, usage rights and redistribution restrictions before product or commercial use. Good for production materials; not a community/critique/forum replacement. Related 音乐网站资源库 AudioJungle SoundsCrate DJ音乐品味与职业能力"
+  },
+  {
+    "title": "StreetVoice街声",
+    "url": "entities/StreetVoice街声.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "original-music",
+      "indie-music",
+      "chinese-music",
+      "artist-community"
+    ],
+    "text": "StreetVoice 街声 is an original music and independent musician platform. The site describes itself as a starting point for music creators to publish works, interact with listeners and connect into a wider ecosystem including 简单生活节、大事发声、派歌版权代理 and artist related services. URL https://www.streetvoice.cn Use In This Wiki Search for original music, independent musicians, Chinese language indie scenes and artist community signals. Use as a source for discovering non mainstream tracks or artists that may fit small event, street dance, pop up or community scenes. Compare with PromoDJ and DJ focused sites when distinguishing original artist ecosystems from DJ dance music libraries. Caveats Treat discovered works as copyrighted unless licensing terms say otherwise. Good for discovery and artist research; product use requires explicit permission or platform compatible licensing. Related 音乐网站资源库 DJ音乐品味与职业能力 小型无DJ场景音乐氛围控制硬件"
+  },
+  {
+    "title": "Sweetwater",
+    "url": "entities/Sweetwater.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "gear",
+      "retailer",
+      "pro-audio",
+      "instruments",
+      "reviews"
+    ],
+    "text": "Sweetwater is a major online retailer for musical instruments, studio gear, pro audio equipment, DJ equipment, software, plug ins and accessories. URL https://www.sweetwater.com/ Use In This Wiki Research microphones, audio interfaces, monitors, synths, instruments, DJ equipment, live sound gear and plug ins. Read product specs, user reviews and category organization before buying or comparing audio equipment. Useful for 小型无DJ场景音乐氛围控制硬件 research because it exposes how pro audio and music gear categories are named, compared and sold. Caveats It is a retailer, so reviews and product pages should be balanced with independent sources before expensive purchases. Not a music素材库; use it for gear research, not track discovery. Related 音乐网站资源库 音频应用Audiobar 硬件必要性来源"
+  },
+  {
+    "title": "TencyMusic",
+    "url": "entities/TencyMusic.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "licensing",
+      "cover-songs",
+      "production-music",
+      "resources"
+    ],
+    "text": "Tency Music is a music licensing and production resource site specializing in high quality re recordings and professional cover versions. It can be useful when a project needs licensed cover songs or production music rather than ordinary streaming platform discovery. URL https://www.tencymusic.com/ Use In This Wiki Search for licensed cover songs, re recorded versions and production music. Use as a reference when studying music licensing options for content creators, businesses and events. Pair with AudioJungle, SoundsCrate, YouTubeAudioLibrary and AudioLibraryNoCopyrightMusic when comparing music source licensing models. Caveats Licensing terms are asset specific and use case specific. Do not assume a track is usable in a product, video, event or ad until the exact license is checked. Related 音乐网站资源库 AudioJungle YouTubeAudioLibrary"
+  },
+  {
+    "title": "Toolstud",
+    "url": "entities/Toolstud.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "tools",
+      "audio-tools",
+      "verification-needed"
+    ],
+    "text": "Toolstud appears in the user provided image as a DJ / production resource platform that gathers online music production tools, including rhythm analysis and audio processing. Public search currently points more strongly to toolstud.io as a general web tools site, so its music specific identity needs follow up verification. URL https://toolstud.io/ Use In This Wiki Tentative entry for online tool aggregation. Use only after confirming the exact music tool page or workflow the user means. If verified, it may belong near VocalRemover, Tunebat and other browser based audio utilities. Caveats Verification needed: the screenshot's description may refer to a specific page or a differently named tool site. Do not treat as a high confidence music production source until the exact URL is confirmed. Related 音乐网站资源库 Tunebat VocalRemover"
+  },
+  {
+    "title": "Tunebat",
+    "url": "entities/Tunebat.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "bpm",
+      "key",
+      "harmonic-mixing",
+      "dj",
+      "analysis"
+    ],
+    "text": "Tunebat is a song key and BPM tool for DJs, producers and remixers. It can search song metadata and also analyze local audio files for key and tempo. URL https://tunebat.com/ Analyzer: https://tunebat.com/analyzer Use In This Wiki Find BPM and key for harmonic mixing and DJ接歌模式 preparation. Search similar tracks by energy, danceability, key, tempo or adjacent style. Analyze local files before remixing, set building or sample matching. Caveats BPM and key are estimates; verify important transitions by ear and in DJ/DAW software. Upload/local analysis behavior and plan limits may change, so check current terms before large scale use. Related 音乐网站资源库 SongBPM VocalRemover DJ接歌模式"
+  },
+  {
+    "title": "VocalRemover",
+    "url": "entities/VocalRemover.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "audio-tool",
+      "vocal-isolation",
+      "karaoke",
+      "bpm",
+      "key"
+    ],
+    "text": "VocalRemover is an online AI audio utility for separating vocals and instrumental tracks. The image also identifies it as useful for pitch/key detection and BPM detection. URL https://vocalremover.org/ Use In This Wiki Extract or isolate vocals and accompaniment for practice, karaoke, remix sketching and reference listening. Use key/BPM related tools as rough support for DJ接歌模式 and song analysis. Useful for singers, cover creators, streamers and music learners who need quick browser based audio processing. Caveats Separated vocals or accompaniment do not automatically become copyright free. Quality depends on source mix and model behavior; treat results as practical drafts unless verified by ear. Related 音乐网站资源库 DJ接歌模式 DJ音乐品味与职业能力"
+  },
+  {
+    "title": "YouTubeAudioLibrary",
+    "url": "entities/YouTubeAudioLibrary.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "audio-library",
+      "youtube",
+      "royalty-free",
+      "sound-effects",
+      "licensing"
+    ],
+    "text": "YouTube Audio Library is YouTube Studio's official library for free production music and sound effects that can be used in videos according to YouTube's library rules. URL https://www.youtube.com/audiolibrary Help page: https://support.google.com/youtube/answer/3376882 Use In This Wiki Find free production music and sound effects for videos. Filter by genre, mood, artist, attribution and duration inside YouTube Studio. Use as a safer first stop for YouTube creator projects than random “no copyright music” channels. Caveats Some tracks may require attribution; check each track before publishing. Official YouTube Audio Library is different from third party channels or websites named “Audio Library.” Rules can change, so preserve source/license notes when using a track. Related 音乐网站资源库 AudioLibraryNoCopyrightMusic AudioJungle SoundsCrate"
+  },
+  {
+    "title": "音频应用Audiobar",
+    "url": "entities/音频应用Audiobar.html",
+    "kind": "entity",
+    "tags": [
+      "music-website",
+      "forum",
+      "chinese-audio",
+      "mixing",
+      "recording",
+      "vst",
+      "gear"
+    ],
+    "text": "音频应用 Audiobar 是中文音频行业论坛，围绕音频、MIDI、录音、混音、音乐制作、VST、乐器、话筒、耳机、声卡等主题组织内容。 URL https://www.audiobar.cn/ Use In This Wiki 查中文音乐制作、录音、混音、VST、硬件设备和工作流经验。 观察国内音频行业社区语言、二手设备、接单、招聘和职业生态。 对 小型无DJ场景音乐氛围控制硬件 的中文用户研究、设备认知和社区投放有参考价值。 Caveats 论坛内容质量需要逐条判断，适合作经验入口，不适合作最终技术依据。 二手交易、招聘、接单信息需要额外核实真实性和时效性。 Related 音乐网站资源库 Sweetwater DJ音乐品味与职业能力"
+  },
+  {
+    "title": "Wiki Index",
+    "url": "index.html",
+    "kind": "page",
+    "tags": [],
+    "text": "This file is maintained by the LLM. Updated on every ingest. Overview Overview — living synthesis across all sources Sources DJ具备的能力和操作：图片资料整理 — 从用户上传图片中整理 DJ 接歌模式、Digging、音乐品味和职业能力。 Hip hop DJ文化理解：图片资料整理 — 从用户上传图片中整理 Hip hop DJ 的文化底蕴、Digging、现场掌控、个人风格和职业精神。 补充音乐网站：DTMWiki、BPM工具、DJ资源、封面与Audio Library — 收录 DTMWiki、Tunebat、SongBPM、Every Noise at Once、Beatport、封面工具和 Audio Library 类资源。 商业授权音乐平台：Epidemic Sound、PremiumBeat、Musicbed — 收录三类付费授权音乐平台：订阅式音乐/SFX、curated royalty free music 和 filmmaker sync licensing。 音乐制作必备网站集合：图片资料整理 — 从用户图片中整理乐理学习、采样音色、版权音乐/音效、人声分离、中文音频社区和设备评测网站。 音乐网站收录清单 — 收录 PromoDJ、DJ92、DJOffice、SkySound 和 StreetVoice，作为可检索/可调用的音乐与声音网站资源。 Party / Dance / Event 场景、硬件必要性与 Reddit 社区映射 — 用于无 DJ / 低门槛音乐控场硬件项目的场景筛选、硬件必要性、V0.1 模块和 Reddit 研究策略。 Entities Grandmaster Flash — Old School Hip hop DJ 标杆，与转盘技术和早期 DJ craft 相关。 Kool Herc — Old School Hip hop DJ 标杆，与 breakbeat 循环和派对根源相关。 DJ Premier — 黄金时代 Hip hop DJ / producer，代表可识别声音标签和采样审美。 J Dilla — producer / DJ adjacent figure，代表破碎节拍、采样和个人 groove 语言。 Kaytranada — 现代创新者，融合电子音乐和 Hip hop groove。 DJ Shadow — 现代 / 器乐 Hip hop 创新者，代表 sample based storytelling。 PromoDJ — DJ / producer 社区和 mix / track discovery 入口。 DJ92新轮回DJ舞曲网 — 中文 DJ 舞曲标签页，适合 mvpdj 音乐、串烧和 remix discovery。 DJOffice音乐网 — 中文 DJ 舞曲精选站，适合按 BPM、key、风格查找舞曲和 edit / mashup 资源。 SkySound — 专业声音设计、影视配乐、sound library 和沉浸式声音制作参考站。 StreetVoice街声 — 原创音乐与独立音乐人平台，适合华语独立音乐和音乐人生态研究。 MusicTheorySite — 乐理学习和调性/和弦/音阶工具入口，当前跳转到 Cancio Learn Music Theory。 Splice — 面向制作人的 royalty free sample、loop、MIDI、preset 和 sound pack 素材库。 AudioJungle — Envato 音频 marketplace，适合查找可授权配乐、音乐和音效。 音频应用Audiobar — 中文音频制作、录音、混音、VST、设备、二手、接单和招聘论坛。 VocalRemover — 在线 AI 人声/伴奏分离、测调和测 BPM 工具。 AbletonLearningMusic — Ableton 官方交互式音乐制作学习平台。 SoundsCrate — ProductionCrate 旗下免费音效和 royalty free music 资源入口。 Sweetwater — 音乐设备、pro audio、DJ 设备、插件和用户评价/购买研究入口。 DTMWiki — 中文 DTM / 编曲百科与社区，适合查编曲、合成器、混音、采样、母带和音色设计知识。 Tunebat — 面向 DJ / 制作人的 BPM、Key、Camelot、能量和相似曲目分析工具。 SongBPM — 轻量歌曲 BPM 查询工具。 EveryNoiseAtOnce — 音乐流派地图和微流派探索工具，适合风格 discovery。 Toolstud — 待核验的在线工具聚合入口，图片称其包含节奏分析和音频处理。 TencyMusic — 授权 cover、重录版本和音乐 licensing 资源入口。 Beatport — 电子舞曲和 DJ focused 音乐商店、榜单、label 与 streaming 平台。 OppsuISearch — Apple 媒体搜索和高清专辑封面下载工具。 YouTubeAudioLibrary — YouTube Studio 官方免费音乐和音效库。 AudioLibraryNoCopyrightMusic — 第三方 no copyright / creator music 发现入口，需逐首核验授权。 EpidemicSound — 面向创作者和品牌的订阅式音乐/SFX授权平台。 PremiumBeat — Shutterstock 旗下 curated royalty free music、loops、stems 和 SFX 平台。 Musicbed — 面向 filmmaker、品牌片、广告片和纪录片的 premium sync licensing 平台。 Concepts 产品知识库定位 — 说明本 Wiki 的主线是产品研究，DJ 内容是服务产品判断的领域材料。 小型无DJ场景音乐氛围控制硬件 — 当前更准确的产品定义：小型无 DJ 场景里的音乐与氛围控制硬件入口。 场景优先级地图 — 以硬件必要性和产品机会判断 party / dance / event 场景优先级。 硬件必要性来源 — 判断为什么某场景需要实体硬件，而不是只靠手机 App 或歌单。 Reddit社区研究策略 — 海外社区观察、发帖方式和用户语言收集策略。 音乐网站资源库 — 面向 DJ 舞曲、原创音乐、音乐制作学习、采样音色、BPM/Key、流派地图、商业授权音乐、音效授权、音频工具、封面和设备研究的可调用网站索引。 DJ接歌模式 — 基于舞曲结构、phrase、频率关系和能量段落的接歌操作框架。 DJ音乐品味与职业能力 — DJ 的曲库、审美系统、现场能力和职业生命周期框架。 HipHopDJ文化理解 — Hip hop DJ 作为文化传承者、音乐叙事者、现场掌控者和 digging 实践者的能力框架。 Syntheses"
+  },
+  {
+    "title": "Overview",
+    "url": "overview.html",
+    "kind": "synthesis",
+    "tags": [],
+    "text": "This page is maintained by the LLM. It is updated on every ingest to reflect the current synthesis across all sources. This is a product focused personal wiki. The current materials begin with DJ/domain learning, but the purpose is product research: understanding users, workflows, cultural context, professional growth, pain points, and product opportunities. See 产品知识库定位. The first source is DJ related and focuses on DJ接歌模式 and DJ音乐品味与职业能力. It should be read as product input, not as the final topic of the wiki. It argues that DJ competence has two connected layers. The operational layer includes understanding dance music structure, choosing出歌点 and接歌点, aligning 8x8 phrases, and using EQ decisions such as low cut, full frequency mixing, and preserving mid/high frequencies to avoid conflicts between kick, bass, vocals, and melodic material. The professional layer argues that long term DJ growth depends on Digging, active search, music taste, structural aesthetics, audience reading, emotional control, and the ability to build a distinctive sound identity rather than only executing standardized technical moves. An emerging product theme is that technology lowers the entry barrier, but taste and listening cognition create differentiation. Equipment, software, and transition templates can converge; a DJ's long term value comes from the depth of their library, their ability to judge structure and energy, and the consistency of their aesthetic worldview. For product work, this suggests opportunity around music discovery, library organization, practice workflows, knowledge scaffolding, scene/community connection, and helping users develop judgment rather than only automating technique. The newest DJ source adds a Hip hop specific layer through HipHopDJ文化理解. It frames the DJ as a storyteller, cultural carrier, rhythm controller, and room shaper rather than a playlist operator. Digging becomes a form of cultural labor: finding records, underground mixtapes, early Black music, jazz, funk, soul, and other buried material, then making that material work in the room. This strengthens a key product caution: a no DJ music control device should not claim to replace DJs. It can reduce phone control friction and help organizers guide flow, but it does not reproduce a DJ's cultural judgment, library depth, MC coordination, drop / break timing, or live narrative sense. The latest source adds 音乐网站资源库, a concrete directory of searchable and callable music/sound websites. PromoDJ, DJ92新轮回DJ舞曲网 and DJOffice音乐网 are useful for DJ / dance music discovery, remix / bootleg / mashup references, BPM / key oriented selection and digging workflows. StreetVoice街声 extends the wiki toward original music, independent musicians and Chinese language indie scenes. SkySound is different: it should be treated as a professional sound design, scoring, sound library and immersive audio reference site rather than a DJ track library. This directory makes the wiki more operational: future questions can ask which site to call for a music search task instead of starting from a blank web search. The newest image based ingest expands the same resource library from “where to find music” into “how to make music.” MusicTheorySite and AbletonLearningMusic cover music theory and interactive beginner production learning. Splice supports samples, loops, MIDI, presets and sound packs. AudioJungle and SoundsCrate cover licensed / royalty free music and sound effects for media projects. VocalRemover adds practical AI audio tooling for vocal/instrumental separation, key detection and BPM detection. 音频应用Audiobar adds Chinese language audio production community knowledge, while Sweetwater adds gear research, pro audio categories and user review signals. This makes 音乐网站资源库 usable as a task router across learning,素材,工具,社区 and设备研究. The latest supplemental ingest adds production knowledge, BPM/key lookup, genre mapping, DJ commerce, cover metadata and Audio Library resources. DTMWiki becomes the Ch"
+  },
+  {
+    "title": "补充音乐网站：DTMWiki、BPM工具、DJ资源、封面与Audio Library",
+    "url": "sources/additional-music-websites-dtm-audio-library.html",
+    "kind": "source",
+    "tags": [
+      "music-production",
+      "websites",
+      "bpm",
+      "key",
+      "dj",
+      "audio-library",
+      "genre-map",
+      "licensing"
+    ],
+    "text": "Summary 这份来源继续扩展 音乐网站资源库，把用户补充的 DTMWiki、图片中的 BPM / 调性工具、音乐数据与风格探索、DJ 与制作资源、专辑封面下载，以及 audio library 类资源收录为可调用网站入口。核心新增节点包括 Tunebat、SongBPM、EveryNoiseAtOnce、Toolstud、TencyMusic、Beatport、OppsuISearch、YouTubeAudioLibrary 和 AudioLibraryNoCopyrightMusic。 分类整理 分类 网站 调用场景 中文编曲 / DTM 百科与社区 DTMWiki 中文编曲、合成器、混音、采样、母带、音色设计、曲风知识 BPM / 调性查询 Tunebat, SongBPM 查询 BPM、Key、Camelot、harmonic mixing、remix 前分析 音乐流派地图 / 数据探索 EveryNoiseAtOnce 探索全球音乐风格、微流派、艺术家和风格邻近关系 DJ / 电子舞曲资源 Beatport 查电子舞曲新歌、榜单、genre、label、独家发行和 DJ streaming 在线制作工具 / 音频工具聚合 Toolstud 图片称其包含节奏分析和音频处理工具，但需后续核验音乐工具属性 授权音乐 / cover / 曲目数据库 TencyMusic 找授权 cover、重录版本和商业音乐 licensing 专辑封面 / 元数据 OppsuISearch 查 Apple 媒体元数据和高清专辑封面 免费音乐 / 音效库 YouTubeAudioLibrary, AudioLibraryNoCopyrightMusic 为视频、直播、短片和内容创作找可用音乐与音效 Key Claims DTMWiki 应归入“中文编曲/制作知识库”，不是素材库；它适合术语、技术概念、曲风和制作问题。 Tunebat 与 SongBPM 都服务 BPM 查询，但 Tunebat 更偏 key/BPM/能量/相似曲目与本地音频分析，SongBPM 更轻量。 EveryNoiseAtOnce 是音乐流派地图和灵感探索工具，但因为数据停止更新，不应当作最新趋势数据库。 Beatport 是电子舞曲和 DJ 生态的重要入口，适合 EDM / club / festival digging、榜单观察和 label 追踪。 YouTubeAudioLibrary 与 AudioLibraryNoCopyrightMusic 需要区分：前者是 YouTube Studio 官方库，后者是第三方免费音乐入口。 图片中的 “The Wichitan” 未找到可靠音乐数据平台身份；当前不应作为高置信可调用资源。 Product Implications 对 DJ接歌模式：Tunebat、SongBPM 和 Beatport 可以支持 BPM、key、genre 和曲目结构准备。 对 DJ音乐品味与职业能力：EveryNoiseAtOnce、Beatport 和 DTMWiki 可以支持风格认知、digging 和制作知识积累。 对 小型无DJ场景音乐氛围控制硬件：YouTubeAudioLibrary、AudioLibraryNoCopyrightMusic、TencyMusic、AudioJungle 和 SoundsCrate 是内容授权研究入口；OppsuISearch 是封面/元数据整理入口。 Contradictions No direct contradictions found. 主要风险是把“免费 / no copyright / royalty free”误解成无条件商用；本来源明确把授权核验作为前置要求。"
+  },
+  {
+    "title": "商业授权音乐平台：Epidemic Sound、PremiumBeat、Musicbed",
+    "url": "sources/commercial-music-licensing-platforms.html",
+    "kind": "source",
+    "tags": [
+      "music-licensing",
+      "royalty-free",
+      "creator-music",
+      "sound-effects",
+      "sync-licensing",
+      "commercial-music"
+    ],
+    "text": "Summary 这份来源把 EpidemicSound、PremiumBeat 和 Musicbed 收录进 音乐网站资源库，形成“商业授权音乐 / 创作者配乐 / 影视广告音乐 licensing”分类。它补足了此前 YouTubeAudioLibrary、AudioLibraryNoCopyrightMusic、AudioJungle、SoundsCrate 和 TencyMusic 偏免费库、marketplace、素材库或 cover licensing 的入口。 分类整理 分类 网站 调用场景 订阅式音乐与音效库 / direct licensing EpidemicSound YouTube、TikTok、Instagram、Twitch、podcast、品牌内容、商业内容的音乐和 SFX Curated royalty free music / Shutterstock 体系 PremiumBeat 视频、广告、电影、电视、企业内容、full tracks / loops / stems / SFX Filmmaker / cinematic sync licensing Musicbed 电影、纪录片、婚礼片、品牌片、广告片、agency / filmmaker 项目 Key Claims EpidemicSound 的优势是创作者规模化使用、音乐与 SFX 一体、订阅式授权和社交平台清除流程。 PremiumBeat 的优势是 curated royalty free 曲库、Shutterstock 背书、项目型视频配乐和 loops / stems。 Musicbed 的优势是 film / commercial / wedding filmmaker 场景里的情绪表达、artist driven 曲库和 sync/master use 授权。 三者都比“免费 no copyright music”更适合严肃商业项目，但都不能跳过逐项目 license 检查。 Product Implications 对 小型无DJ场景音乐氛围控制硬件，这组平台是“可授权内容来源”和“商业模式参考”，不是直接可抓取的免费曲库。 对内容创作者产品，license tracking 可能是刚需：项目、客户、渠道、授权类型、发布时间和 license 文件需要被保存。 对 DJ / event 场景，商业音乐授权与现场公开播放/同步使用不是同一个问题，需要和场地/PRO/平台规则分开判断。 Connections 音乐网站资源库 — 把三者放入商业授权音乐平台分类。 YouTubeAudioLibrary — 免费官方库，对应更低成本的视频配乐入口。 AudioJungle — marketplace 型授权音乐入口。 SoundsCrate — 免费/免版税音效和音乐素材库。 TencyMusic — cover / 重录版本 / licensing 参考入口。 Contradictions No direct contradictions found. 主要注意：royalty free、direct license、sync license、subscription cleared、single track license 是不同授权语言，不能混用。"
+  },
+  {
+    "title": "DJ具备的能力和操作：图片资料整理",
+    "url": "sources/dj-capabilities-and-operations-image-notes.html",
+    "kind": "source",
+    "tags": [
+      "dj",
+      "mixing",
+      "music-taste",
+      "career",
+      "image-notes"
+    ],
+    "text": "Summary 这组图片把 DJ 能力拆成两个层面：一是可执行的接歌与混音操作，二是决定职业生命周期的音乐品味与审美系统。操作层面强调理解舞曲结构、识别出歌点和接歌点、按 8x8 拍与 phrase 对齐、处理低频/人声/旋律冲突；职业层面强调 Digging、曲库差异化、读懂舞池、主动搜索、结构审美和长期听觉训练。整体结论是：技术能力决定 DJ 的下限，音乐品味和审美能力决定上限。 Key Claims DJ 接歌必须先理解舞曲结构：Intro、Break、Break Down、Build up、Drop、Outro 等段落决定了接歌点与能量关系。 常见接歌操作包括“头接尾”“人声或旋律叠加结尾鼓点”“前奏鼓点叠加人声或旋律”等结构组合。 低切、全频混音、保留中高音、人声减低频等手法，本质上服务于频率避让和情绪衔接。 Digging 是 DJ 建立差异化曲库和声音身份的基础，不能只依赖榜单、平台推荐或流行 Remix/Edit。 职业 DJ 除了技术，还要读懂舞池、调动情绪，并在个人审美和现场需求之间建立平衡。 数字 DJ 时代降低了设备和技术门槛，真正拉开差距的是音乐选择、结构审美和主动搜索能力。 DJ 的音乐品味不是“喜欢某种风格”，而是一套长期形成的声音判断系统。 成熟 DJ 的职业定位会受审美系统影响：商业功能型 DJ、underground 文化型 DJ、音乐策划、厂牌、空间音乐设计或声音艺术方向。 Key Quotes “技术只是进入行业的门票，而音乐品味，才决定你最终会成为什么样的人。” “技术能力决定下限，品味决定上限。” “做DJ最重要的一点，就是Digging/Diggin'。” Connections DJ接歌模式 — 图片中的 6 种接歌课件主要沉淀为结构化混音操作。 DJ音乐品味与职业能力 — 图片中的职业生命周期文章主要沉淀为审美、Digging、职业定位和长期训练。 Contradictions No contradictions found. This is the first ingested DJ related source in the wiki."
+  },
+  {
+    "title": "Hip-hop DJ文化理解：图片资料整理",
+    "url": "sources/hiphop-dj-cultural-understanding-image-notes.html",
+    "kind": "source",
+    "tags": [
+      "dj",
+      "hip-hop",
+      "digging",
+      "music-culture",
+      "live-control",
+      "image-notes"
+    ],
+    "text": "Summary 这组图片强调 Hip hop DJ 不只是音乐播放器，而是文化传承者、节奏掌控者、现场氛围创造者和音乐叙事者。材料把优秀 DJ 的能力拆成文化底蕴、digging 曲库能力、scratch / beat juggling / blending 等技术功底、读懂人群和配合 MC 的现场能力、个人声音标签与职业精神。对产品研究而言，它提醒：无 DJ 场景的音乐控制产品只能帮助降低控场摩擦，不能把真正 DJ 的文化判断、曲库深度和现场叙事能力简化成“播放控制”。 Key Claims 真正的 Hip hop DJ 是用音乐讲故事的人，转盘不仅是工具，也是连接过去与未来的桥梁。 DJ 的核心差异不只在操作，而在文化底蕴、digging、曲库深度、现场判断和个人风格。 Digging 是一种文化劳动：从黑胶、地下 mixtape、早期黑人音乐、爵士、放克、灵魂乐等谱系中挖掘音乐。 好 DJ 不只是“什么火放什么”，还应该能做到“放什么火什么”：把被埋没的音乐带到现场并让它成立。 现场能力包括读懂观众、根据情绪调整曲目、配合 MC 的 drop / break / 留白，以及制造反差混搭或采样彩蛋。 技术功底包括 scratch、beat juggling、blending、设备掌控和突发故障应对。 个人风格来自声音标签、视觉符号、原创 mixtape / remix / beat tape，以及长期稳定的音乐世界观。 职业精神包括设备维护、保护音质、支持地下场景、本土 battle 和社区文化。 Key Quotes “真正的 Hiphop DJ 是用音乐讲故事的人。” “技术可以练习，但对文化的热爱和创造力才是灵魂所在。” “什么火放什么” 与 “放什么火什么” 到底要做哪一种 DJ？ Connections HipHopDJ文化理解 — 将图片中的文化、技术、现场和职业精神沉淀成概念框架。 DJ音乐品味与职业能力 — 补充“品味决定上限”的 Hip hop 文化版本，强调 digging 和曲库身份。 DJ接歌模式 — 与技术层连接：scratch、beat juggling、blending 和 drop / break 判断都服务现场叙事。 小型无DJ场景音乐氛围控制硬件 — 提醒产品不能声称替代 DJ，只能服务无 DJ 场景里的局部控场问题。 Contradictions No contradictions found. This source extends the existing DJ taste and mixing pages by adding Hip hop cultural context and DJ as storyteller framing."
+  },
+  {
+    "title": "音乐制作必备网站集合：图片资料整理",
+    "url": "sources/music-production-website-collection-images.html",
+    "kind": "source",
+    "tags": [
+      "music-production",
+      "websites",
+      "learning",
+      "samples",
+      "sound-effects",
+      "tools",
+      "gear"
+    ],
+    "text": "Summary 这份来源把用户图片中的 8 个“音乐制作必备网站”整理成分类索引，并收录为 Wiki 中可搜索、可调用的音乐制作资源：MusicTheorySite、Splice、AudioJungle、音频应用Audiobar、VocalRemover、AbletonLearningMusic、SoundsCrate 和 Sweetwater。它扩展了 音乐网站资源库：此前资源库偏 DJ 曲库、原创音乐和声音制作参考；这次补上了乐理学习、采样音色、版权音乐/音效、人声分离、中文音频社区和设备购买评测。 分类整理 分类 网站 适合调用的问题 乐理学习 / 调性工具 MusicTheorySite, AbletonLearningMusic “如何学调性/和弦/音阶？”“零基础如何理解 beat、bassline、melody、song structure？” 采样 / MIDI / 预设库 Splice “找某种风格的 sample / loop / MIDI / preset”“做 beat 需要什么素材包？” 版权音乐 / 音效市场 AudioJungle, SoundsCrate “视频/广告/游戏配乐去哪找？”“找免版税音效和背景音乐” 人声分离 / 音频工具 VocalRemover “提取人声/伴奏”“测调”“测 BPM”“做翻唱伴奏” 中文音频制作社区 音频应用Audiobar “中文录音/混音/VST/设备经验去哪查？”“国内音频行业论坛和二手设备/接单信息” 设备购买 / 评测 / 插件研究 Sweetwater “买声卡/话筒/监听/合成器/DJ 设备前看什么评价？” Key Claims 音乐制作网站不应混成一个列表；按任务分类才能真正“可调用”。 MusicTheorySite 当前会跳转到 Cancio 的 Learn Music Theory，适合查基础乐理、调性、和弦、音阶。 AbletonLearningMusic 更适合零基础交互式学习：在浏览器里直接组合 drums、bass、chords、melodies。 Splice 是 sample / FX / preset / MIDI 的核心素材入口，但使用时仍要理解订阅和授权规则。 AudioJungle 与 SoundsCrate 都属于可授权音乐/音效素材入口，但一个更偏 marketplace，一个更偏免费/免版税素材库。 VocalRemover 是实用工具站，适合人声/伴奏分离、翻唱准备和基础音乐分析，但不会自动解决原曲版权问题。 音频应用Audiobar 和 Sweetwater 不主要提供素材，而是提供社区经验、设备信息、口碑评价和行业观察。 Product Implications 对 小型无DJ场景音乐氛围控制硬件 来说，这组网站可分成“内容来源”“学习入口”“工具能力”“设备研究”四层。 内容来源：Splice、AudioJungle、SoundsCrate。 学习入口：MusicTheorySite、AbletonLearningMusic。 工具能力：VocalRemover。 设备与社区研究：Sweetwater、音频应用Audiobar。 如果产品未来涉及曲库推荐、素材调用、用户上传处理或自动伴奏/人声分离，需要把授权边界作为前置约束。 Connections 音乐网站资源库 — 这份来源扩展了资源库的“音乐制作”分类。 DJ音乐品味与职业能力 — 采样、乐理和社区资源有助于 Digging 与声音判断。 DJ接歌模式 — BPM、key、调性学习和人声/伴奏分离工具可辅助理解接歌素材。 小型无DJ场景音乐氛围控制硬件 — 这些网站能支持内容来源、音频处理、设备研究和用户教育。 Contradictions No contradictions found. 这份来源与此前 DJ / 音乐网站资源互补，但需要更严格地区分 discovery、学习、工具、素材授权和设备购买。"
+  },
+  {
+    "title": "音乐网站收录清单",
+    "url": "sources/music-website-directory.html",
+    "kind": "source",
+    "tags": [
+      "music-discovery",
+      "dj",
+      "digging",
+      "websites",
+      "product-research"
+    ],
+    "text": "Summary 这份来源把用户指定的 5 个音乐/声音相关网站收录为个人 Wiki 可检索资源：PromoDJ、DJ92新轮回DJ舞曲网、DJOffice音乐网、SkySound 和 StreetVoice街声。它的用途不是替代平台自身搜索，而是在 Wiki 里建立“什么时候该调用哪个站点”的索引，让后续关于 DJ 曲库、中文舞曲、原创音乐、独立音乐人、声音设计和配乐参考的问题可以直接引用这些入口。 Key Claims PromoDJ 更适合作为 DJ / producer 社区、mix、track 和国外 DJ 作品 discovery 入口。 DJ92新轮回DJ舞曲网 是一个中文 DJ 舞曲标签页，适合围绕特定标签查找 mvpdj 音乐相关资源。 DJOffice音乐网 更接近 DJ 舞曲下载/试听资源站，页面维度包含 BPM、key、风格、金币、下载和收藏，适合查中文 DJ、Vina House、Techno、Electro / House / Tech、Bootleg / Mashup / Edit 等资源。 StreetVoice街声 更适合原创音乐、独立音乐人、华语新声音和音乐人生态观察。 SkySound 指向专业影视声音制作、音乐配乐、音效库、field recording 和沉浸式声音服务；它是声音制作参考站，不是 DJ 曲库。 这些网站都应优先作为 discovery / research 入口；下载、公开播放、采样、商用或产品内调用时需要单独确认授权和版权边界。 Site Directory 调用场景 优先站点 适合搜索的问题 DJ 舞曲 / 串烧 / Remix / Bootleg / BPM / Key DJOffice音乐网, DJ92新轮回DJ舞曲网, PromoDJ “找适合 cypher 的中文 remix”、“按 BPM 找 Vina House”、“找 DJ edit / mashup 参考” DJ / producer 社区作品 PromoDJ “找国外 DJ mix 参考”、“找 producer self release track” 原创音乐 / 独立音乐人 StreetVoice街声 “找华语独立音乐人”、“观察原创音乐社区语言”、“找适合小型现场的原创曲风” 声音设计 / 配乐 / 沉浸式声音 SkySound “参考影视声音服务”、“研究 sound library / field recording / scoring workflow” Connections 音乐网站资源库 — 这份来源沉淀出的可调用网站索引。 DJ音乐品味与职业能力 — 网站收录服务于 Digging、曲库建设和音乐判断。 HipHopDJ文化理解 — 对 DJ 作为 digging / storytelling 角色的材料补充。 小型无DJ场景音乐氛围控制硬件 — 未来可作为曲库入口、推荐策略和场景研究来源。 Contradictions No contradictions found. 这份来源扩展了现有 DJ / 产品研究材料，补上了具体可查询网站入口。"
+  },
+  {
+    "title": "Party / Dance / Event 场景、硬件必要性与 Reddit 社区映射",
+    "url": "sources/party-scenes-hardware-reddit-mapping.html",
+    "kind": "source",
+    "tags": [
+      "product-research",
+      "hardware",
+      "party",
+      "dance",
+      "reddit",
+      "scene-selection"
+    ],
+    "text": "Summary 这份文档是当前产品 Wiki 的核心产品研究资料之一。它不是在讨论“哪些场景需要 DJ”，而是在判断哪些小型 party / dance / event 场景需要一个真实存在的音乐、灯光、控制、麦克风与氛围硬件入口。它把街舞练舞局、cypher、高校街舞社、house party、fitness class、coffee rave、brand pop up 等场景按硬件必要性、产品机会、控场者、关键硬件要求和 Reddit 社区进行映射，最终把产品从“AI DJ 音响”重新定义为“小型无DJ场景音乐氛围控制硬件”。 Relationship To The Wiki 这份资料应作为产品主线的场景筛选与产品定义基础。它连接了之前的 DJ接歌模式 和 DJ音乐品味与职业能力，但更靠近产品机会判断：哪些用户场景需要硬件，为什么手机/歌单不够，哪些功能应该进入 V0.1，以及应该如何在 Reddit 社区观察真实用户语言。 Key Claims 第一阶段不应追求覆盖所有 party，而应聚焦“音乐重要 + 没有专业 DJ + 手机/歌单不够 + 需要低门槛实体控制点”的场景。 最优先验证的场景是街舞练舞局、小型 cypher、高校街舞社/舞房活动、小型 house party、fitness class、coffee rave 和 brand pop up。 硬件必要性来自 7 个来源：声学、控制、灯光、麦克风、空间锚点、可靠性和商业付费。 产品不应定义为“AI DJ 音响”，而应定义为“小型无 DJ 场景里的音乐与氛围控制硬件入口”。 V0.1 应优先包含音响输出、实体音量旋钮、简单控乐按钮、App 曲库入口和平滑切歌；麦克风 ducking、基础灯光反馈、外接音频输出可作为 P1。 Club、rave、wedding、大型 battle、KTV、watch party 等不适合第一阶段，因为专业系统成熟、容错要求高或音乐控制逻辑不匹配。 Reddit 研究不应直接问产品需求，而应先观察社区语言，再用文化/场景讨论帖验证现象。 Key Quotes “不是判断某个场景是否需要 DJ，而是判断这个场景是否需要一个真实存在的音乐、灯光、控制、麦克风与氛围硬件入口。” “一个小型无 DJ 场景里的音乐与氛围控制硬件入口。” “音乐重要 + 没有专业 DJ + 手机/歌单不够 + 需要低门槛实体控制点。” Priority Scenes P0 / 第一批验证： 街舞练舞局 / Open Session。 小型 Cypher。 高校街舞社 / 舞房活动。 P1 / 第二阶段泛化： 小型 House Party。 Fitness / Workout Class。 Coffee Rave / Daytime Dance Event。 Brand Pop up / 潮流活动。 不建议第一阶段： Club / Nightclub。 Rave / EDM Festival。 Wedding Reception。 大型正式 Battle。 KTV / Karaoke。 Watch Party / Game Night。 Product Implications 产品核心用户不一定是专业 DJ，而是小型现场里的 host、组织者、老师、MC、社团负责人、空间主理人或最有责任感的控场者。 核心价值不是自动播放音乐，而是让现场拥有可感知、可控制、可靠、低门槛的音乐与氛围入口。 街舞/练舞/cypher 场景适合验证“普通歌单不够控场”的问题。 House party、coffee rave、brand pop up 适合验证“硬件作为空间锚点和氛围装置”的价值。 Fitness class 说明同一底层能力可以被翻译为“课程阶段控制”和“教练讲话 ducking”。 Connections 产品知识库定位 — 这份资料是产品研究主线的高权重输入。 小型无DJ场景音乐氛围控制硬件 — 文档最终沉淀出的产品定义。 场景优先级地图 — 各类 party / dance / event 场景的切入优先级。 硬件必要性来源 — 判断为什么需要实体硬件而不是纯 App。 Reddit社区研究策略 — 观察海外社区语言和需求的方式。 DJ接歌模式 — 作为街舞、cypher、open session 中“音乐流动”能力的操作背景。 DJ音乐品味与职业能力 — 作为理解音乐选择、Digging 和审美差异化的背景。 Contradictions No contradictions found. This source refines the earlier DJ focused materials by putting them under a product research frame."
+  }
+]
